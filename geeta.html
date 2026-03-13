@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geeta Stitching Centre | Master Tailors</title>
+    <style>
+        /* Modern Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --primary-yellow: #FFD700;
+            --dark-accent: #222;
+            --white: #ffffff;
+        }
+
+        body {
+            background-color: var(--primary-yellow);
+            color: var(--dark-accent);
+        }
+
+        /* Header Section */
+        header {
+            background: var(--dark-accent);
+            color: var(--primary-yellow);
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 3rem 1rem;
+            text-align: center;
+            background: linear-gradient(180deg, var(--primary-yellow) 0%, #ffec85 100%);
+        }
+
+        /* Services Grid */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .card {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            background-color: #eee; /* Placeholder color */
+        }
+
+        .card-content {
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        /* Contact Section */
+        .contact-info {
+            background: var(--dark-accent);
+            color: var(--white);
+            padding: 3rem 1rem;
+            margin-top: 3rem;
+            text-align: center;
+            border-radius: 50px 50px 0 0;
+        }
+
+        .contact-info p {
+            margin: 10px 0;
+            font-size: 1.1rem;
+        }
+
+        .highlight {
+            color: var(--primary-yellow);
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1rem;
+            font-size: 0.9rem;
+            background: #111;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>GEETA STITCHING CENTRE</h1>
+        <p>Precision in Every Stitch</p>
+    </header>
+
+    <section class="hero">
+        <h2>Expert Tailoring for Every Occasion</h2>
+        <p>Custom designs, perfect fits, and premium finishing.</p>
+    </section>
+
+    <div class="container">
+        <div class="services">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&w=500" alt="Ladies Suit Design">
+                <div class="card-content">
+                    <h3>Ladies Suits</h3>
+                    <p>Designer Salwar Kameez, Anarkali, Kurtis, and Blouses crafted to perfection.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1594932224828-b4b05a83296c?auto=format&fit=crop&w=500" alt="Gents Suit Design">
+                <div class="card-content">
+                    <h3>Gents Suits</h3>
+                    <p>Bespoke Three-piece Suits, Blazers, Shirts, and Traditional Kurta Pajamas.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="contact-info">
+        <h2>Visit Us Today</h2>
+        <p>Experience the art of custom tailoring.</p>
+        <br>
+        <p><strong>Address:</strong> <span class="highlight">Main Market, Street No. 4, Near City Plaza, New Delhi - 110001</span></p>
+        <p><strong>Contact No:</strong> <span class="highlight">+91 98765 43210</span></p>
+        <p><strong>Timing:</strong> 10:00 AM - 8:00 PM (Monday Closed)</p>
+    </section>
+
+    <footer>
+        &copy; 2026 Geeta Stitching Centre. All rights reserved.
+    </footer>
+
+</body>
+</html>
